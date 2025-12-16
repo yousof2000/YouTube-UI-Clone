@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YouTube Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylles/general.css">
+    <link rel="stylesheet" href="stylles/header.css">
+    <link rel="stylesheet" href="stylles/video.css">
+    <link rel="stylesheet" href="stylles/sidebar.css">
+</head>
+
+<body>
+
+    <header class="header"> 
+        
+        <div class="header-left-section"> 
+            <img class="menu-logo" src="icon/hamburger-menu.svg" alt="Hamburger Menu Icon">
+            <img class="youtube-logo" src="icon/youtube-logo.svg" alt="YouTube Logo">
+        </div>
+        
+        <div class="header-middle-section"> 
+            <input class="search-input" type="text" placeholder="Search"> 
+            
+            <button class="search-button">
+                <img class="search-icon" src="icon/search.svg" alt="Search Button">
+                <div class="tooltip">Search</div>
+            </button> 
+
+            <button class="voice-search-button">
+                <img class="voice-icon" src="icon/voice-search-icon.svg" alt="Voice Search">
+                <div class="tooltip">Search with your voice </div>
+            </button>
+        </div>
+        
+        <div class="header-right-section"> 
+            
+            <div class="icon-container">
+                <img class="upload-icon" src="icon/upload.svg" alt="Upload Video" > 
+                <div class="tooltip">Create </div>
+            </div>
+            
+            <div class="icon-container">
+                <img class="youtube-apps-icon" src="icon/youtube-apps.svg" alt="YouTube Apps">
+                <div class="tooltip">YouTube Apps </div>
+            </div>
+            
+            <div class="notifications-icon-container">
+                <img class="notifications-icon" src="icon/notifications.svg" alt="Notifications Icon">
+                <div class="notification-count">3</div>
+                <div class="tooltip">Notifications </div>
+            </div>
+            
+            <img class="user-picture" src="icon/my-channel.svg" alt="Your Channel Profile Picture" >
+        </div>
+    </header>
+    
+    <nav class="sidebar">
+        <a href="#" class="sidebar-link">
+            <img src="icon/home.svg" alt="Home Icon">
+            <div>Home</div>
+        </a>
+        <a href="#" class="sidebar-link">
+            <img src="icon/explore.svg" alt="Explore Icon">
+            <div>Explore</div>
+        </a>
+        <a href="#" class="sidebar-link">
+            <img src="icon/subscriptions.svg" alt="Subscriptions Icon">
+            <div>Subscriptions</div>
+        </a>
+        <a href="#" class="sidebar-link">
+            <img src="icon/originals.svg" alt="Originals Icon">
+            <div>Originals</div>
+        </a>
+        <a href="#" class="sidebar-link">
+            <img src="icon/youtube-music.svg" alt="YouTube Music Icon">
+            <div>YouTube Music</div>
+        </a>
+        <a href="#" class="sidebar-link">
+            <img src="icon/library.svg" alt="Library Icon">
+            <div>Library</div>
+        </a>
+    </nav>
+    
+    <main class="video-grid">
+        
+        <div class="video-preview">
+            
+            <a href="#" class="thumbnail-link">
+                <div class="thumbnail-container">
+                    <img class="thumbnail-image" src="pictures/thumbnail-1.webp" alt="Video thumbnail: Talking Tech and AI">
+                    <div class="video-time"> 14:20</div>
+                </div>
+            </a>
+            
+            <div class="video-info-grid">
+                
+                <a href="#" class="channel-picture-link">
+                    <img class="channel-picture" src="pictures/channel-1.jpeg" alt="Channel profile: Marques Brownlee">
+                </a>
+                
+                <div class="video-details">
+                    <h3 class="video-title">
+                        Talking Tech and AI with Google CEO Sundar Pichai! 
+                    </h3>
+                    
+                    <p class="video-author">
+                        Marques Brownlee
+                    </p>
+                    
+                    <p class="video-stats">
+                        3.4M views &middot; 6 months ago
+                    </p> 
+                </div>
+            </div>
+        </div>
+        
+        <div class="video-preview">
+            <a href="#" class="thumbnail-link">
+                <div class="thumbnail-container">
+                    <img class="thumbnail-image" src="pictures/thumbnail-2.webp" alt="Video thumbnail: Try Not To Laugh Challenge">
+                    <div class="video-time"> 8:22</div>
+                </div>
+            </a>
+            <div class="video-info-grid">
+                <a href="#" class="channel-picture-link">
+                    <img class="channel-picture" src="pictures/channel-2.jpeg" alt="Channel profile: Markiplier">
+                </a>
+                <div class="video-details">
+                    <h3 class="video-title">
+                        Try Not To Laugh Challenge #9 
+                    </h3>
+                    <p class="video-author">
+                        Markiplier
+                    </p>
+                    <p class="video-stats">
+                        19M views &middot; 4 years ago
+                    </p> 
+                </div>
+            </div>
+        </div>
+        
+        <div class="video-preview">
+            <a href="#" class="thumbnail-link">
+                <div class="thumbnail-container">
+                    <img class="thumbnail-image" src="pictures/thumbnail-3.webp" alt="Video thumbnail: Anything You Can Fit In The Circle">
+                    <div class="video-time"> 9:13</div>
+                </div>
+            </a>
+            <div class="video-info-grid">
+                <a href="#" class="channel-picture-link">
+                    <img class="channel-picture" src="pictures/channel-3.jpeg" alt="Channel profile: SSSniperWolf">
+                </a>
+                <div class="video-details">
+                    <h3 class="video-title">
+                        Anything You Can Fit In The Circle I’ll Pay For
+                    </h3>
+                    <p class="video-author">
+                        SSSniperWolf
+                    </p>
+                    <p class="video-stats">
+                        3.4M views &middot; 6 months ago
+                    </p> 
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <a href="#" class="thumbnail-link">
+                <div class="thumbnail-container">
+                    <img class="thumbnail-image" src="pictures/thumbnail-4.webp" alt="Video thumbnail: The Simplest Math Problem No One Can Solve">
+                    <div class="video-time"> 22:9</div>
+                </div>
+            </a>
+            <div class="video-info-grid">
+                <a href="#" class="channel-picture-link">
+                    <img class="channel-picture" src="pictures/channel-4.jpeg" alt="Channel profile: RealLifeLore">
+                </a>
+                <div class="video-details">
+                    <h3 class="video-title">
+                        The Simplest Math Problem No One Can Solve
+                    </h3>
+                    <p class="video-author">
+                        RealLifeLore
+                    </p>
+                    <p class="video-stats">
+                        19M views &middot; 4 years ago
+                    </p> 
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <a href="#" class="thumbnail-link">
+                <div class="thumbnail-container">
+                    <img class="thumbnail-image" src="pictures/thumbnail-5.webp" alt="Video thumbnail: Why Planes Don't Fly Over Tibet">
+                    <div class="video-time"> 11:17</div>
+                </div>
+            </a>
+            <div class="video-info-grid">
+                <a href="#" class="channel-picture-link">
+                    <img class="channel-picture" src="pictures/channel-5.jpeg" alt="Channel profile: TED-Ed">
+                </a>
+                <div class="video-details">
+                    <h3 class="video-title">
+                        Why Planes Don't Fly Over Tibet
+                    </h3>
+                    <p class="video-author">
+                        TED-Ed
+                    </p>
+                    <p class="video-stats">
+                        3.4M views &middot; 6 months ago
+                    </p> 
+                </div>
+            </div>
+        </div>
+
+        <div class="video-preview">
+            <a href="#" class="thumbnail-link">
+                <div class="thumbnail-container">
+                    <img class="thumbnail-image" src="pictures/thumbnail-6.webp" alt="Video thumbnail: MrBeast: The Biggest Challenge Yet">
+                    <div class="video-time"> 19:59</div>
+                </div>
+            </a>
+            <div class="video-info-grid">
+                <a href="#" class="channel-picture-link">
+                    <img class="channel-picture" src="pictures/channel-6.jpeg" alt="Channel profile: MrBeast">
+                </a>
+                <div class="video-details">
+                    <h3 class="video-title">
+                        MrBeast: The Biggest Challenge Yet
+                    </h3>
+                    <p class="video-author">
+                        MrBeast
+                    </p>
+                    <p class="video-stats">
+                        19M views &middot; 4 years ago
+                    </p> 
+                </div>
+            </div>
+        </div>
+        
+    </main>
+</body>
+</html>
