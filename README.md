@@ -1,5 +1,8 @@
 # YouTube UI Clone
 
+## My site is live at:
+https://yousof2000.github.io/YouTube-UI-Clone/
+
 ## Description
 A static, non-interactive front-end clone of the YouTube homepage.  
 Displays video thumbnails with durations and placeholders for video content.  
